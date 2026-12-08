@@ -1,0 +1,851 @@
+<!DOCTYPE html>
+<html lang="id" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Pascal Eyota Lukman — Informatics Student at Pradita University focusing on cybersecurity, application logic, and UI design.">
+  <title>Pascal Eyota Lukman — Informatics Student &amp; Portfolio</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'emerald-accent': '#34D399',
+        'on-emerald-accent': '#052E16',
+        'light-primary': '#004AC6',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#2563EB',
+        'light-on-primary-container': '#EEEFFF',
+        'light-secondary': '#495C95',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#ACBFFF',
+        'light-on-secondary-container': '#394C84',
+        'light-tertiary': '#943700',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#BC4800',
+        'light-on-tertiary-container': '#FFEDE6',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FAF8FF',
+        'light-on-background': '#171B26',
+        'light-surface': '#FAF8FF',
+        'light-surface-dim': '#D7D9E8',
+        'light-surface-bright': '#FAF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F2F3FF',
+        'light-surface-container': '#EBEDFC',
+        'light-surface-container-high': '#E5E7F6',
+        'light-surface-container-highest': '#DFE2F1',
+        'light-on-surface': '#171B26',
+        'light-surface-variant': '#DFE1F4',
+        'light-on-surface-variant': '#434655',
+        'light-outline': '#737686',
+        'light-outline-variant': '#C3C6D7',
+        'light-inverse-surface': '#2C303B',
+        'light-inverse-on-surface': '#EEF0FF',
+        'light-inverse-primary': '#B4C5FF',
+        'dark-primary': '#B4C5FF',
+        'dark-on-primary': '#002A78',
+        'dark-primary-container': '#2563EB',
+        'dark-on-primary-container': '#EEEFFF',
+        'dark-secondary': '#B4C5FF',
+        'dark-on-secondary': '#182D63',
+        'dark-secondary-container': '#33467E',
+        'dark-on-secondary-container': '#A4B6F5',
+        'dark-tertiary': '#FFB596',
+        'dark-on-tertiary': '#581E00',
+        'dark-tertiary-container': '#BC4800',
+        'dark-on-tertiary-container': '#FFEDE6',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F131D',
+        'dark-on-background': '#DFE2F1',
+        'dark-surface': '#0F131D',
+        'dark-surface-dim': '#0F131D',
+        'dark-surface-bright': '#353944',
+        'dark-surface-container-lowest': '#0A0E18',
+        'dark-surface-container-low': '#171B26',
+        'dark-surface-container': '#1C1F2A',
+        'dark-surface-container-high': '#262A35',
+        'dark-surface-container-highest': '#313540',
+        'dark-on-surface': '#DFE2F1',
+        'dark-surface-variant': '#434655',
+        'dark-on-surface-variant': '#C3C6D7',
+        'dark-outline': '#8D90A0',
+        'dark-outline-variant': '#434655',
+        'dark-inverse-surface': '#DFE2F1',
+        'dark-inverse-on-surface': '#2C303B',
+        'dark-inverse-primary': '#0053DB',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Source Code Pro"', 'sans-serif'],
+        'code': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+        'code-sm': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@600;700;800&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Source+Code+Pro:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface font-body antialiased selection:bg-dark-primary-container selection:text-dark-on-primary-container">
+  <div class="min-h-screen flex flex-col bg-dark-surface text-dark-on-surface">
+
+    <!-- Top Navigation -->
+    <header class="sticky top-0 z-30 border-b border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#top" class="inline-flex items-center gap-gutter-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary rounded">
+          <span data-component-id="badge-dot" data-component-type="badge" data-component-variant="dot" role="status" aria-label="Available for collaboration" class="inline-block w-2 h-2 rounded-full bg-emerald-accent"></span>
+          <span class="font-headline text-title-md text-dark-on-surface" data-design-text-token="title-md">Pascal Eyota Lukman</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#about" class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">About Me</a>
+          <a href="#academic" class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Academic</a>
+          <a href="#projects" class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Projects</a>
+          <a href="#activity" class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Activity</a>
+          <a href="#contact" class="font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors duration-state-change ease-state-change" data-design-text-token="label-lg">Contacts</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-sm">
+          <a href="https://github.com/Pascalel524" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">code</span>
+            <span data-design-text-token="label-lg">GitHub</span>
+          </a>
+
+          <button type="button" id="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-nav" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface hover:bg-dark-surface-container-high hover:border-dark-primary transition-colors duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation -->
+      <nav id="mobile-nav" aria-label="Mobile navigation" class="hidden md:hidden border-t border-dark-outline-variant bg-dark-surface-container-low px-gutter-lg py-gutter-md flex flex-col gap-gutter-sm">
+        <a href="#about" class="py-1.5 font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">About Me</a>
+        <a href="#academic" class="py-1.5 font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">Academic</a>
+        <a href="#projects" class="py-1.5 font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">Projects</a>
+        <a href="#activity" class="py-1.5 font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">Activity</a>
+        <a href="#contact" class="py-1.5 font-body text-label-lg text-dark-on-surface-variant hover:text-dark-primary transition-colors">Contacts</a>
+      </nav>
+    </header>
+
+    <main id="top" class="flex-1 flex flex-col">
+
+      <!-- Hero Section -->
+      <section class="max-w-6xl w-full mx-auto px-gutter-lg py-section">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-xl items-center">
+          <div class="md:col-span-7 flex flex-col gap-gutter-lg items-start">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <span data-component-id="badge-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-on-emerald-accent border border-emerald-accent text-emerald-accent font-label text-label-sm">
+                <span data-design-text-token="label-sm">Pradita University</span>
+              </span>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-dark-surface-container-high border border-dark-outline-variant text-dark-primary font-label text-label-sm">
+                <span data-design-text-token="label-sm">Informatics Student</span>
+              </span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <p class="font-label text-label-md text-dark-primary uppercase tracking-wider" data-design-text-token="label-md">
+                Hi, Saya
+              </p>
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-dark-on-surface text-balance">
+                Pascal Eyota Lukman
+              </h1>
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty">
+                Mahasiswa IT di Universitas Pradita yang berfokus pada pembelajaran <span class="text-dark-on-surface font-medium">cybersecurity</span>, pengembangan logika aplikasi, dan kolaborasi tim.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="#projects" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary-container hover:text-dark-on-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                <span data-design-text-token="label-lg">Explore Projects</span>
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_downward</span>
+              </a>
+
+              <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+                <span data-design-text-token="label-lg">Get in Touch</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="md:col-span-5 flex flex-col items-center md:items-end gap-gutter-md">
+            <div class="w-full max-w-sm rounded-xl bg-dark-surface-container border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+              <div class="overflow-hidden rounded-full bg-dark-surface-container-lowest">
+                <img src="assets/portrait.jpg" alt="Portrait of Pascal Eyota Lukman" class="w-full aspect-square object-cover">
+              </div>
+              <div class="flex items-center justify-between gap-gutter-sm px-gutter-xs">
+                <span data-component-id="typography-label" data-component-type="typography" data-component-variant="label" data-design-text-token="label-sm" class="font-label text-label-sm text-dark-on-surface-variant">
+                  Tangerang, Indonesia
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-emerald-accent tabular-nums">
+                  24 Mei 2007
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me, Information & Academic History -->
+      <section id="about" class="bg-dark-surface-container-low border-y border-dark-outline-variant py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg grid grid-cols-1 md:grid-cols-12 gap-gutter-xl">
+
+          <!-- Left Column: About Me -->
+          <div class="md:col-span-5 flex flex-col gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary uppercase tracking-wider" data-design-text-token="label-sm">Profile</span>
+              <h2 class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">
+                About Me
+              </h2>
+            </div>
+
+            <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+              Saya adalah mahasiswa IT dari Universitas Pradita dengan minat besar untuk belajar cybersecurity begitu juga untuk mengembangkan teamwork skill.
+            </p>
+
+            <div class="flex flex-col gap-gutter-sm pt-gutter-sm">
+              <span class="font-label text-label-sm text-dark-on-surface-variant uppercase tracking-wider" data-design-text-token="label-sm">Focus Areas</span>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md text-emerald-accent" aria-hidden="true">security</span>
+                  <span data-design-text-token="label-sm">Cybersecurity</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">groups</span>
+                  <span data-design-text-token="label-sm">Teamwork Skill</span>
+                </span>
+                <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-dark-on-surface">
+                  <span class="material-symbols-outlined text-body-md text-dark-primary" aria-hidden="true">terminal</span>
+                  <span data-design-text-token="label-sm">Python &amp; Logic</span>
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Information + Academic History -->
+          <div id="academic" class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-gutter-lg">
+
+            <!-- Personal Information Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant h-full">
+              <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Information</h3>
+                <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">badge</span>
+              </header>
+
+              <dl class="flex flex-col gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <dt class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Lahir</dt>
+                  <dd class="font-body text-body-md text-dark-on-surface tabular-nums" data-design-text-token="body-md">24 Mei 2007</dd>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <dt class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Tempat tinggal</dt>
+                  <dd class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Tangerang</dd>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <dt class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Universitas</dt>
+                  <dd class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Pradita University — Informatics</dd>
+                </div>
+              </dl>
+            </article>
+
+            <!-- Academic History Card -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant h-full">
+              <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Academic History</h3>
+                <span class="material-symbols-outlined text-title-lg text-emerald-accent" aria-hidden="true">school</span>
+              </header>
+
+              <ol class="flex flex-col gap-gutter-md">
+                <li class="flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Pradita University</span>
+                  <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">Current</span>
+                </li>
+                <li class="flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">SMA Anak Panah</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SMA</span>
+                </li>
+                <li class="flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">SMP Tarakanita</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SMP</span>
+                </li>
+                <li class="flex items-baseline justify-between gap-gutter-sm">
+                  <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">SD Pahoa</span>
+                  <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">SD</span>
+                </li>
+              </ol>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Projects Section -->
+      <section id="projects" class="max-w-6xl w-full mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-dark-primary uppercase tracking-wider" data-design-text-token="label-sm">Case Study</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">
+              Projects
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+            Eksplorasi produksi media edukatif, pemrograman, dan problem solving.
+          </p>
+        </div>
+
+        <!-- Featured Project 01: Video Editing -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+          <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums">
+                  <span data-design-text-token="label-sm">01</span>
+                </span>
+                <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">Video Editing • Kewarganegaraan</span>
+              </div>
+              <h3 class="font-headline text-headline-md md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                Video Editing Project
+              </h3>
+            </div>
+
+            <a href="https://kelompok1kewarganegaraancom.wordpress.com/" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-lg">Project Website</span>
+            </a>
+          </header>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Di semester ini Saya ikut andil sebagai editor dalam proyek video ini dengan melakukan proses penyuntingan visual, pengaturan transisi, sinkronisasi audio, serta memastikan hasil akhir video tampil lebih menarik dan komunikatif bagi penonton.
+          </p>
+
+          <!-- Two YouTube Video Deliverables -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <a href="https://www.youtube.com/watch?v=Ry9PMLMk6u8" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive-nested" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">YouTube • Video 01</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">play_circle</span>
+                </div>
+                <h4 class="font-headline text-title-lg text-dark-on-surface text-balance" data-design-text-token="title-lg">
+                  Mitigasi Penyalahgunaan Fabrikasi Data dengan Generatif AI
+                </h4>
+                <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Diskusi bersama narasumber Riza Afrizal Hasby, S.H., M.H. — Kelompok 1 Kewarganegaraan, Informatika Universitas Pradita.
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant font-label text-label-sm text-dark-primary">
+                <span data-design-text-token="label-sm">Watch on YouTube</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </div>
+            </a>
+
+            <a href="https://www.youtube.com/watch?v=TWWRyEmRd4E" target="_blank" rel="noopener noreferrer" data-component-id="card-interactive-nested" data-component-type="card" data-component-variant="interactive" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary h-full">
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-label text-label-sm text-dark-primary" data-design-text-token="label-sm">YouTube • Video 02</span>
+                  <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">play_circle</span>
+                </div>
+                <h4 class="font-headline text-title-lg text-dark-on-surface text-balance" data-design-text-token="title-lg">
+                  Ancaman Pidana dan Pelanggaran Etika di Balik Pemalsuan Riset Berbasis AI
+                </h4>
+                <p class="font-body text-body-sm text-dark-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Analisis aspek hukum (UU ITE, UU PDP, KUHP) dan etika akademik dalam kasus pemalsuan data riset berbasis AI.
+                </p>
+              </div>
+              <div class="flex items-center gap-gutter-xs pt-gutter-sm border-t border-dark-outline-variant font-label text-label-sm text-dark-primary">
+                <span data-design-text-token="label-sm">Watch on YouTube</span>
+                <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_outward</span>
+              </div>
+            </a>
+          </div>
+
+          <footer class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Video Editor</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Editing Scope</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Visual Cut, Transisi &amp; Audio Sync</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Topic</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Etika Digital &amp; Generatif AI</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Featured Project 02: Python Chess Game -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+          <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums">
+                  <span data-design-text-token="label-sm">02</span>
+                </span>
+                <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">Game • Python 3</span>
+              </div>
+              <h3 class="font-headline text-headline-md md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                Python Chess Game
+              </h3>
+            </div>
+
+            <a href="https://github.com/Pascalel524" target="_blank" rel="noopener noreferrer" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded bg-dark-primary text-dark-on-primary font-body text-label-lg transition-colors duration-state-change ease-state-change hover:bg-dark-secondary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary self-start md:self-auto">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">open_in_new</span>
+              <span data-design-text-token="label-lg">View on GitHub</span>
+            </a>
+          </header>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Membuat game catur sederhana menggunakan Python dengan implementasi logika permainan, sistem bidak, dan antarmuka papan catur sebagai latihan pengembangan aplikasi dan problem solving.
+          </p>
+
+          <!-- Code + Interactive Board Split -->
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+
+            <!-- Left: Python Source Code Well -->
+            <div class="lg:col-span-7 rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <span class="font-code text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+                  tugas_akhir.py
+                </span>
+                <button type="button" id="copy-code-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Copy Python snippet" class="inline-flex items-center justify-center w-8 h-8 rounded bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:text-dark-primary">
+                  <span class="material-symbols-outlined text-body-md" aria-hidden="true">content_copy</span>
+                </button>
+              </div>
+              <pre id="python-snippet" class="font-code text-code-sm text-dark-on-surface overflow-x-auto leading-relaxed"><code><span class="text-dark-primary">class</span> <span class="text-emerald-accent">Board</span>:
+    <span class="text-dark-on-surface-variant">&#34;&#34;&#34;Board stores pieces in a 2D list and provides move generation.&#34;&#34;&#34;</span>
+
+    <span class="text-dark-primary">def</span> <span class="text-emerald-accent">__init__</span>(self):
+        <span class="text-dark-on-surface-variant"># Component 4: data structures (list of lists, dicts)</span>
+        self.grid = [[<span class="text-dark-tertiary">None</span>] * BOARD_SIZE <span class="text-dark-primary">for</span> _ <span class="text-dark-primary">in</span> range(BOARD_SIZE)]
+        self.setup_initial()
+
+    <span class="text-dark-primary">def</span> <span class="text-emerald-accent">setup_initial</span>(self):
+        <span class="text-dark-on-surface-variant">&#34;&#34;&#34;Place pieces in starting positions.&#34;&#34;&#34;</span>
+        <span class="text-dark-primary">for</span> x <span class="text-dark-primary">in</span> range(BOARD_SIZE):
+            self.grid[1][x] = Piece(<span class="text-emerald-accent">&#39;P&#39;</span>, BLACK)
+            self.grid[6][x] = Piece(<span class="text-emerald-accent">&#39;P&#39;</span>, WHITE)
+        <span class="text-dark-on-surface-variant"># rooks, knights, bishops, queen, king</span>
+        self.grid[0][0] = Piece(<span class="text-emerald-accent">&#39;R&#39;</span>, BLACK)
+        self.grid[7][7] = Piece(<span class="text-emerald-accent">&#39;R&#39;</span>, WHITE)</code></pre>
+            </div>
+
+            <!-- Right: Interactive 8x8 Chessboard Preview -->
+            <div class="lg:col-span-5 rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+                  Board Preview (8×8)
+                </span>
+                <button type="button" id="reset-board-btn" class="font-label text-label-sm text-dark-primary hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-dark-primary rounded" data-design-text-token="label-sm">
+                  Reset Board
+                </button>
+              </div>
+
+              <div id="chess-board" class="grid grid-cols-8 border border-dark-outline-variant rounded overflow-hidden aspect-square w-full max-w-xs mx-auto" role="grid" aria-label="Interactive Python Chess Board">
+                <!-- Populated by js/main.js -->
+              </div>
+
+              <p id="board-status" class="font-label text-label-sm text-dark-on-surface-variant text-center" data-design-text-token="label-sm">
+                Click any piece to inspect its coordinate
+              </p>
+            </div>
+
+          </div>
+
+          <footer class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Data Structure</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">2D List &amp; Piece Objects</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Core Logic</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Turn &amp; Move Validation</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Outcome</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Problem Solving Practice</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Featured Project 03: UI Design — Treekinator -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+          <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums">
+                  <span data-design-text-token="label-sm">03</span>
+                </span>
+                <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">UI Design • Web App</span>
+              </div>
+              <h3 class="font-headline text-headline-md md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                Treekinator
+              </h3>
+            </div>
+          </header>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Di sini saya berperan sebagai UI designer Treekinator. Treekinator adalah website yang membantu orang-orang yang ingin masuk ke bidang IT dari bidang yang ingin dipelajari sampai bahasa pemrograman yang sesuai.
+          </p>
+
+          <!-- Two UI Screen Previews: Page Home & Decision Flow -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Screen 1: Page Home -->
+            <div class="rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <span class="font-label text-label-sm text-dark-tertiary" data-design-text-token="label-sm">Page Home — IT Tracks</span>
+                <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Treekinator</span>
+              </div>
+              <div class="grid grid-cols-2 sm:grid-cols-3 gap-gutter-sm">
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">smart_toy</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">AI</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">security</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Cyber</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">code</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Web</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">smartphone</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Mobile</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">sensors</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">IoT</span>
+                </div>
+                <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant flex items-center gap-gutter-xs">
+                  <span class="material-symbols-outlined text-body-md text-dark-tertiary" aria-hidden="true">sports_esports</span>
+                  <span class="font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">Game</span>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Pilih bidang sesuai minat untuk menelusuri jalur belajar.
+              </p>
+            </div>
+
+            <!-- Screen 2: Decision Tree Flow -->
+            <div class="rounded-md bg-dark-surface-container-lowest border border-dark-outline-variant p-gutter-md flex flex-col justify-between gap-gutter-md">
+              <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+                <span class="font-label text-label-sm text-dark-tertiary" data-design-text-token="label-sm">Interactive Flow</span>
+                <span class="material-symbols-outlined text-body-md text-dark-on-surface-variant" aria-hidden="true">account_tree</span>
+              </div>
+              <div class="flex flex-col gap-gutter-sm">
+                <div class="p-gutter-sm rounded bg-dark-tertiary-container text-dark-on-tertiary-container text-center font-body text-body-sm" data-design-text-token="body-sm">
+                  Pertanyaan Penentuan Jalur
+                </div>
+                <div class="grid grid-cols-2 gap-gutter-sm">
+                  <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant text-center font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">
+                    Pilihan 1
+                  </div>
+                  <div class="p-gutter-sm rounded bg-dark-surface-container border border-dark-outline-variant text-center font-label text-label-sm text-dark-on-surface" data-design-text-token="label-sm">
+                    Pilihan 2
+                  </div>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-dark-on-surface-variant" data-design-text-token="body-sm">
+                Navigasi bercabang dengan efek fokus saat hover hingga rekomendasi bahasa pemrograman.
+              </p>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">UI Designer</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Scope</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Track Selector &amp; Branching Flow</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Audience</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Calon Pembelajar Bidang IT</span>
+            </div>
+          </footer>
+        </article>
+
+        <!-- Featured Project 04: UI Website Kampus — Portal OBE -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="flex flex-col gap-gutter-lg p-gutter-lg md:p-gutter-xl rounded-lg bg-dark-surface-container border border-dark-outline-variant">
+          <header class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-md pb-gutter-md border-b border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-dark-primary-container text-dark-on-primary-container font-label text-label-sm tabular-nums">
+                  <span data-design-text-token="label-sm">04</span>
+                </span>
+                <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">UI Design • Campus Web</span>
+              </div>
+              <h3 class="font-headline text-headline-md md:text-headline-lg text-dark-on-surface" data-design-text-token="headline-lg">
+                UI Website Kampus
+              </h3>
+            </div>
+          </header>
+
+          <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            Mendesain antarmuka website kampus untuk memperkenalkan sistem kurikulum Outcome Based Education (OBE) dengan tampilan modern, responsif, dan mudah dipahami oleh mahasiswa.
+          </p>
+
+          <!-- Portal OBE Light-Mode Interface Preview -->
+          <div class="rounded-md bg-light-surface text-light-on-surface border border-dark-outline-variant p-gutter-lg flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-light-primary" aria-hidden="true">school</span>
+                <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Portal OBE</span>
+              </div>
+              <div class="flex items-center gap-gutter-md font-body text-body-sm text-light-on-surface-variant">
+                <span data-design-text-token="body-sm">Home</span>
+                <span data-design-text-token="body-sm">Kurikulum</span>
+                <span data-design-text-token="body-sm">Tentang OBE</span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+              <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+                <h4 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">
+                  Outcome Based Education untuk Masa Depan Mahasiswa
+                </h4>
+                <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+                  Kurikulum berbasis capaian pembelajaran untuk menciptakan lulusan yang kompeten, adaptif, dan siap industri.
+                </p>
+                <div class="flex flex-wrap items-center gap-gutter-sm">
+                  <span class="inline-flex items-center px-4 py-2 rounded bg-light-primary text-light-on-primary font-body text-label-sm" data-design-text-token="label-sm">
+                    Explore Curriculum
+                  </span>
+                  <span class="inline-flex items-center px-4 py-2 rounded border border-light-outline-variant text-light-on-surface font-body text-label-sm" data-design-text-token="label-sm">
+                    Learn More
+                  </span>
+                </div>
+              </div>
+
+              <div class="lg:col-span-6 grid grid-cols-2 gap-gutter-sm">
+                <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">120+</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Mata Kuliah</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">12</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">CPL</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">8</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Profil Lulusan</span>
+                </div>
+                <div class="p-gutter-md rounded bg-light-surface-container-lowest border border-light-outline-variant flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">95%</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Link &amp; Match Industri</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <footer class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-md border-t border-dark-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Platform</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Portal OBE Kampus</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Focus</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Kurikulum &amp; Capaian Lulusan</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Design Goal</span>
+              <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Modern, Responsif &amp; Informatif</span>
+            </div>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Activity Section -->
+      <section id="activity" class="bg-dark-surface-container-low border-t border-dark-outline-variant py-section">
+        <div class="max-w-6xl mx-auto px-gutter-lg flex flex-col gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-dark-primary uppercase tracking-wider" data-design-text-token="label-sm">Outside Code</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">
+              Activity
+            </h2>
+          </div>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="flex flex-col gap-gutter-lg p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+            <header class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-dark-outline-variant">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-emerald-accent" data-design-text-token="label-sm">Music &amp; Community</span>
+                <h3 class="font-headline text-title-lg text-dark-on-surface" data-design-text-token="title-lg">
+                  Church Bassist
+                </h3>
+              </div>
+              <span class="material-symbols-outlined text-title-lg text-emerald-accent" aria-hidden="true">music_note</span>
+            </header>
+
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg items-center">
+              <div class="md:col-span-6 flex flex-col gap-gutter-lg">
+                <p class="font-body text-body-lg text-dark-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                  Selain aktivitas perkuliahan dan proyek IT, saya juga bermain bass untuk tim musik di gereja sebagai bentuk pelayanan serta melatih kekompakan dan kerja sama tim.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md pt-gutter-sm border-t border-dark-outline-variant">
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Instrument</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Electric Bass</span>
+                  </div>
+                  <div class="flex flex-col gap-gutter-xs">
+                    <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Role</span>
+                    <span class="font-body text-body-md text-dark-on-surface" data-design-text-token="body-md">Church Music Team</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="md:col-span-6 overflow-hidden rounded-md border border-dark-outline-variant bg-dark-surface-container-lowest">
+                <img src="assets/bassist.jpg" alt="Pascal Eyota Lukman playing electric bass in church music team" class="w-full aspect-video object-cover">
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Contacts Section -->
+      <section id="contact" class="max-w-6xl w-full mx-auto px-gutter-lg py-section flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm text-dark-primary uppercase tracking-wider" data-design-text-token="label-sm">Connect</span>
+            <h2 class="font-headline text-display-md-mobile md:text-display-md text-dark-on-surface" data-design-text-token="display-md">
+              Contacts
+            </h2>
+          </div>
+          <p class="font-body text-body-md text-dark-on-surface-variant max-w-md text-pretty" data-design-text-token="body-md">
+            Terbuka untuk diskusi proyek IT, kolaborasi cybersecurity, atau pengembangan aplikasi.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <a href="https://github.com/Pascalel524" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary">GitHub</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">code</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-dark-on-surface">@Pascalel524</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Lihat repositori dan proyek pemrograman</span>
+            </div>
+          </a>
+
+          <div class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-emerald-accent">Location</span>
+              <span class="material-symbols-outlined text-title-lg text-emerald-accent" aria-hidden="true">location_on</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-dark-on-surface">Tangerang, Indonesia</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Universitas Pradita — Informatika</span>
+            </div>
+          </div>
+
+          <a href="https://kelompok1kewarganegaraancom.wordpress.com/" target="_blank" rel="noopener noreferrer" class="flex flex-col justify-between gap-gutter-md p-gutter-lg rounded-md bg-dark-surface-container border border-dark-outline-variant transition-colors duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:border-dark-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-dark-primary">
+            <div class="flex items-center justify-between gap-gutter-sm">
+              <span class="font-label text-label-sm text-dark-primary">Project Hub</span>
+              <span class="material-symbols-outlined text-title-lg text-dark-primary" aria-hidden="true">language</span>
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <span class="font-headline text-title-lg text-dark-on-surface">Kelompok 1 Web</span>
+              <span class="font-body text-body-sm text-dark-on-surface-variant">Website proyek Kewarganegaraan</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-dark-outline-variant bg-dark-surface-container-lowest">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-label text-label-sm text-dark-on-surface-variant">
+          © 2026 Pascal Eyota Lukman. Built with Stitch Design Tokens.
+        </span>
+        <a href="#top" class="inline-flex items-center gap-1.5 font-label text-label-sm text-dark-primary hover:underline">
+          <span>Back to top</span>
+          <span class="material-symbols-outlined text-body-md" aria-hidden="true">arrow_upward</span>
+        </a>
+      </div>
+    </footer>
+
+  </div>
+  <script src="js/main.js"></script>
+</body>
+</html>
